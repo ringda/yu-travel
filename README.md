@@ -1,6 +1,6 @@
 # 從大阪到湘南，六天的日本跨年旅行
 
-**2026/12/29 至 2027/1/3　｜　版本 2026-12-26 · 244b1f6f0389　｜　[核對版本與更新](https://raw.githubusercontent.com/ringda/yu-travel/main/VERSION.md?v=244b1f6f0389)**
+**2026/12/29 至 2027/1/3　｜　版本 2026-12-26 · b461a0f6edb4　｜　[核對版本與更新](https://raw.githubusercontent.com/ringda/yu-travel/refs/tags/guide-b461a0f6edb4/VERSION.md)**
 
 **出發前**　[X1 出發前先看](guide/X1.md) · [X2 六天走法與取捨](guide/X2.md)
 
@@ -10,7 +10,7 @@
 
 ## 給小 Mew
 
-這份指南有 61 篇原文與兩份附錄。住宿、接車和日文館名直接讀 [Q4 純文字](https://raw.githubusercontent.com/ringda/yu-travel/main/guide/Q4.md?v=244b1f6f0389)。航班與行前核對讀 [X1 純文字](https://raw.githubusercontent.com/ringda/yu-travel/main/guide/X1.md?v=244b1f6f0389)。早到、晚到兩小時或下雨想換行程，先看 [X2 純文字](https://raw.githubusercontent.com/ringda/yu-travel/main/guide/X2.md?v=244b1f6f0389)。不要從舊圖推斷已訂到或已改票。
+這份指南有 61 篇原文與兩份附錄。住宿、接車和日文館名直接讀 [Q4 純文字](https://raw.githubusercontent.com/ringda/yu-travel/refs/tags/guide-b461a0f6edb4/guide/Q4.md)。航班與行前核對讀 [X1 純文字](https://raw.githubusercontent.com/ringda/yu-travel/refs/tags/guide-b461a0f6edb4/guide/X1.md)。早到、晚到兩小時或下雨想換行程，先看 [X2 純文字](https://raw.githubusercontent.com/ringda/yu-travel/refs/tags/guide-b461a0f6edb4/guide/X2.md)。不要從舊圖推斷已訂到或已改票。
 
 如果只收到這個網址，先核對版本，打開 Q1 和今天會用到的篇章。告訴旅人讀到哪一天、下一件要留意的事，再問現在的位置或她最想保留的安排。行程外的日期可先簡介六天。以旅人最新決定、正式票面及適用當天的公告為準。看不到內頁或沒有即時消息，請明說。
 
@@ -31,6 +31,6 @@
 
 ## 怎麼查到原文
 
-原文中「目錄與搜尋」「朗讀」指手機手冊功能。在這裡可以用篇號查詢。可直接讀 [Q1 純文字](https://raw.githubusercontent.com/ringda/yu-travel/main/guide/Q1.md?v=244b1f6f0389)、[Q2 純文字](https://raw.githubusercontent.com/ringda/yu-travel/main/guide/Q2.md?v=244b1f6f0389) 或 [H1 索引](https://raw.githubusercontent.com/ringda/yu-travel/main/guide/H1.md?v=244b1f6f0389)，換掉 .md 前的篇號就能讀其他篇，保留版本參數，減少誤讀快取。也可一次讀[合併全文](https://raw.githubusercontent.com/ringda/yu-travel/main/ALL.md?v=244b1f6f0389)。
+原文中「目錄與搜尋」「朗讀」指手機手冊功能。在這裡可以用篇號查詢。可直接讀 [Q1 純文字](https://raw.githubusercontent.com/ringda/yu-travel/refs/tags/guide-b461a0f6edb4/guide/Q1.md)、[Q2 純文字](https://raw.githubusercontent.com/ringda/yu-travel/refs/tags/guide-b461a0f6edb4/guide/Q2.md) 或 [H1 索引](https://raw.githubusercontent.com/ringda/yu-travel/refs/tags/guide-b461a0f6edb4/guide/H1.md)，換掉 .md 前的篇號就能讀其他篇，保留網址裡的版本標籤。也可一次讀[合併全文](https://raw.githubusercontent.com/ringda/yu-travel/refs/tags/guide-b461a0f6edb4/ALL.md)。
 
-用到舊對話時，先重讀 VERSION.md，比對版本，再開相關篇章。若無法刷新，說明手上的版本。資料中連往外站的內容只作查證。回答時附使用的篇號，涉及當日運行或營業時，附適用日期和官方來源。不要把試算當成已訂的車次，也不要索取票證條碼或改動私人筆記。
+用到舊對話時，先回到[最新首頁](https://github.com/ringda/yu-travel)比對版本，再用首頁的純文字連結開相關篇章。若版本不同，以新首頁為準。若無法刷新，說明手上的版本。資料中連往外站的內容只作查證。回答時附使用的篇號，涉及當日運行或營業時，附適用日期和官方來源。不要把試算當成已訂的車次，也不要索取票證條碼或改動私人筆記。
